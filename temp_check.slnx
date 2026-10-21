@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="temp_check/temp_check.vcxproj" Id="b70e2aa8-989c-4b5c-9877-ffd8b86fac9a" />
+</Solution>
